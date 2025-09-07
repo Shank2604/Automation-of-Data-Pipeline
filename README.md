@@ -39,3 +39,6 @@ This stage involves extracting relevant fields like title, explanation, url, and
 3. Load (L):
 The transformed data is loaded into a Postgres table using PostgresHook.
 If the target table doesn’t exist in the Postgres database, it is created automatically as part of the DAG using a create table task.
+
+<img width="1859" height="959" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/34170287-ff3e-4a79-aa38-8b42b740c5b0" />
+
